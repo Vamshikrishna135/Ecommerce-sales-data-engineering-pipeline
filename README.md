@@ -72,7 +72,21 @@ The E-Commerce Sales Analytics Dashboard provides insights into:
 Dashboard: ["https://dbc-41b12cd1-560a.cloud.databricks.com/dashboardsv3/01f2046abda71395a39ff08df5a2b0cf/published?o=7474655832662537"]
 
 📸 Project Screenshots
-Screenshots of the Bronze, Silver, Gold and dashboard components are available in the "screenshots" folder.
+
+### ETL Pipeline
+![ETL Pipeline](screenshots/ETL_Pipeline.png)
+
+### PySpark Implementation
+![PySpark](screenshots/PySpark.png)
+
+### Bronze Layer
+![Bronze Layer](screenshots/Bronze_layer.png)
+
+### Silver Layer
+![Silver Layer](screenshots/Silver_layer.png)
+
+### Gold Layer
+![Gold Layer](screenshots/Gold_layer.png)
 
 💡 Key Learning Outcomes
 - Understanding end-to-end data engineering workflows.
@@ -90,7 +104,5 @@ It provided practical experience in data processing, data quality management, an
 
 👨‍💻 Author
 Palukuri Vamshi Krishna
-
 B.Tech – Computer Science Engineering
-
 GitHub: "Vamshikrishna135" (https://github.com/Vamshikrishna135)
